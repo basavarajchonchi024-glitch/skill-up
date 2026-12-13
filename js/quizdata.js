@@ -1,0 +1,7 @@
+// ---------- quizdata.js : Member 3 - quiz questions for each skill ----------
+// Each quiz entry is [question, [options], index of the correct option].
+Object.assign(SKILLS["Java"],{quiz:[["What is the output of System.out.println(5 + 3);?",["8","53","5+3","Error"],0],["Which keyword creates a subclass?",["implements","extends","inherits","super"],1],["Which is NOT a primitive type?",["int","boolean","String","char"],2]]});
+Object.assign(SKILLS["Python"],{quiz:[["Which creates a list?",["(1,2)","[1,2]","{1,2}","<1,2>"],1],["Which keyword defines a function?",["func","function","def","fn"],2],["len('abc') returns?",["2","3","4","Error"],1]]});
+Object.assign(SKILLS["C Programming"],{quiz:[["Which symbol gets an address?",["*","&","#","@"],1],["Which header has printf?",["stdlib.h","string.h","stdio.h","math.h"],2],["Array index starts at?",["0","1","-1","Any"],0]]});
+Object.assign(SKILLS["Web Development"],{quiz:[["Which tag makes a link?",["<a>","<p>","<div>","<img>"],0],["CSS stands for?",["Computer Style Sheets","Cascading Style Sheets","Creative Style System","Colorful Sheets"],1],["Which runs in the browser?",["JavaScript","MySQL","Spring Boot","Kotlin"],0]]});
+Object.assign(SKILLS["Database Management"],{quiz:[["Which command reads data?",["INSERT","SELECT","DROP","ALTER"],1],["A primary key must be?",["Unique","Null","Repeated","Text"],0],["ACID: the 'A' means?",["Access","Atomicity","Array","Alias"],1]]});
