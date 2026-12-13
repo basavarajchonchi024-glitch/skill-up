@@ -1,0 +1,2 @@
+// ---------- interndata.js : Member 5 - internship list ----------
+const INTERN=[["Software Development Intern","Google","Remote · 3 months","Java"],["Java Developer Intern","Microsoft","Remote · 3 months","Java"],["Full Stack Intern","Amazon","On-site · 6 months","Web Development"],["Python Data Intern","Infosys","Hybrid · 3 months","Python"],["Database Intern","Oracle","Remote · 2 months","Database Management"],["Embedded C Intern","Bosch","On-site · 6 months","C Programming"]];

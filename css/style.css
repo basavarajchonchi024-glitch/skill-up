@@ -53,3 +53,13 @@ pre.flash{animation:flash .6s}.star{display:inline-block;animation:popIn .6s .2s
 #fl{transition:transform .25s ease-out}
 nav{z-index:2}main{position:relative;z-index:1}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+
+/* ---------- DARK MODE (Member 5) ---------- */
+.theme-btn{position:fixed;top:12px;right:14px;z-index:50;width:40px;height:40px;padding:0;border-radius:50%;font-size:18px;background:var(--card);color:var(--ink);border:1px solid var(--line);box-shadow:0 2px 8px rgba(0,0,0,.15)}
+html[data-theme="dark"]{--ink:#e9e8f7;--side:#15133a;--acc:#8b73ff;--bg:#12112a;--card:#1d1b3d;--mut:#a3a1c4;--ok:#3fd09b;--line:#34315f}
+html[data-theme="dark"] button.ghost{background:transparent;color:var(--acc)}
+html[data-theme="dark"] .tabs button{background:#2a2866;color:var(--ink)}html[data-theme="dark"] .tabs .on{background:var(--acc);color:#12112a}
+html[data-theme="dark"] button{color:#12112a}html[data-theme="dark"] .theme-btn{color:var(--ink)}html[data-theme="dark"] nav a{color:#e9e8f7}
+html[data-theme="dark"] .opt:has(input:checked){background:#2b2870}
+html[data-theme="dark"] .opt.right{background:#0f3d2e}html[data-theme="dark"] .opt.wrong{background:#4a1f26}
+html[data-theme="dark"] input,html[data-theme="dark"] select,html[data-theme="dark"] textarea{background:#15133a;color:var(--ink)}
